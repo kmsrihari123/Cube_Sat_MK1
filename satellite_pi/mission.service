@@ -1,0 +1,13 @@
+[Unit]
+Description=CubeSat mission
+After=multi-user.target
+
+[Service]
+User=rasberry
+WorkingDirectory=/home/rasberry
+ExecStart=/usr/bin/python3 /home/rasberry/mission.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
